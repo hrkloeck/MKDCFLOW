@@ -14,6 +14,9 @@
 
 set -euo pipefail  # safer bash: exit on error, unset vars are errors
 
+# write and read setting for MS files in condor
+umask 002
+
 # Define MS dataset
 DATA_FILE=$1
 
